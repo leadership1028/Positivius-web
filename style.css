@@ -1,0 +1,416 @@
+.navbar{
+padding-left: 100px;
+padding-right: 100px;
+    height:68px;
+    width: 1440px;
+}
+.navdiv{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+li{
+    text-decoration: none;
+    list-style: none;
+    display: inline-block;
+}
+li a{
+    color: #191A23;
+    margin-right: 25px;
+}
+button{
+    width:161px;
+    height:48px;
+    align-items: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    size: 20px;
+    border-radius: 16px;
+    border: 1px solid #191A23;
+    gap: 10px;
+    transition: all ease-in-out 0.4s;
+}
+button:hover{
+    background-color:#B9ff66;
+    color: #191A23;
+    transform: translate(20px);
+}
+nav a{
+    text-decoration: none;
+   
+}
+
+.header h1 {
+    width: 531px;
+    height: 231px;
+    font-size: 60px; 
+    line-height: 120%;
+    font-weight: 500; 
+    margin-bottom: 20px; 
+   
+}
+
+.header p {
+    width: 489px;
+    height: 112px;
+    font-weight: 400;
+    font-size: 20px; 
+    margin-top: 0; 
+    line-height: 28px; 
+}
+
+.header {
+    padding: 0;
+    margin: 0;
+    display: flex;
+     padding-left: 100px;
+    padding-right: 100px;
+}
+.ihi img{
+    width: 600px;
+    height: 515px;
+}
+.btn2{
+    width: 262px;
+    height: 68px;
+    border-radius: 14px;
+    gap: 10px;
+    padding: 20px 35px;
+    background-color: #191A23;
+    color: white;
+}
+.logotype{
+    width: 1440px;
+    height: 48px;
+    gap: 70px;
+    display: flex;
+    padding-right: 100px;
+    padding-left: 100px;
+    margin-bottom: 75px;
+    background-color: #191A23;
+    transition: all 1s ease-in-out;
+}
+.logotype img:hover{
+    cursor: pointer;
+    transform: scale(0.5);
+
+}
+.service h2{
+    width: 178px;
+    height: 51px;
+    border-radius:7px;
+    gap: 10px;
+    padding-right: 7px;
+    padding-left: 7px;
+    background-color: #B9ff66;
+    color: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    size: 40px;
+    font-weight: 500px;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+.service{
+    display: flex;
+    width: 1280px;
+    height: 161px;
+    padding-bottom: 0px;
+}
+.service p{
+  size: 18px;
+}
+.servicebook{
+    width: 1440px;
+    height: 1010px;
+    gap: 40px;
+}
+.cards {
+    width: 1440px;
+    height: 310px;
+    padding-right: 100px;
+    padding-left: 100px;
+    gap: 40px;
+    display: flex;
+}
+.card1 {
+    width: 600px;
+    height: 310px;
+    border-radius: 45px;
+    border: 1px solid black;
+    padding: 50px;
+    display: flex;
+    flex-direction: wrap ;
+    justify-content: space-between;
+    background-color: #f3f3f3;
+}
+
+.card1 h1{
+    width: 221px;
+    height: 76px;
+    background: #B9FF66;
+    margin: 0; 
+    border-radius: 14px;
+}
+.img {
+    width: 210px;
+    height: 166px;
+    margin-top: 10px;
+}
+
+.link img {
+    
+    margin-top: 150px;
+}
+.block{
+    display: block;
+}
+.card2{
+    width: 600px;
+    height: 310px;
+    border-radius: 45px;
+    border: 1px solid black;
+    padding: 50px;
+    display: flex;
+    flex-direction: wrap ;
+    justify-content: space-between;
+    background-color: #B9FF66;
+}
+
+.card2 h1{
+    width: 221px;
+    height: 76px;
+    background: #f3f3f3;
+    margin: 0; 
+    border-radius: 14px;
+}
+.img {
+    width: 210px;
+    height: 166px;
+    margin-top: 10px;
+}
+
+.link img {
+    
+    margin-top: 150px;
+}
+.block{
+    display: block;
+}
+.cards {
+    width: 1440px;
+    height: 310px;
+    padding-right: 100px;
+    padding-left: 100px;
+    gap: 40px;
+    display: flex;
+}
+.card1 {
+    width: 600px;
+    height: 310px;
+    border-radius: 45px;
+    border: 1px solid black;
+    padding: 50px;
+    display: flex;
+    flex-direction: wrap ;
+    justify-content: space-between;
+    background-color: #f3f3f3;
+}
+
+.card1 h1{
+    width: 221px;
+    height: 76px;
+    background: #B9FF66;
+    margin: 0; 
+    border-radius: 14px;
+}
+.img {
+    width: 210px;
+    height: 166px;
+    margin-top: 10px;
+}
+
+.link img {
+    
+    margin-top: 150px;
+}
+.block{
+    display: block;
+}
+.card2{
+    width: 600px;
+    height: 310px;
+    border-radius: 45px;
+    border: 1px solid black;
+    padding: 50px;
+    display: flex;
+    flex-direction: wrap ;
+    justify-content: space-between;
+    background-color: #B9FF66;
+}
+
+.card2 h1{
+    width: 221px;
+    height: 76px;
+    background: #f3f3f3;
+    margin: 0; 
+    border-radius: 14px;
+}
+.img {
+    width: 210px;
+    height: 166px;
+    margin-top: 10px;
+}
+
+.link img {
+    
+    margin-top: 150px;
+}
+.block{
+    display: block;
+}
+.cardse {
+    width: 1440px;
+    height: 310px;
+    padding-right: 100px;
+    padding-left: 100px;
+    gap: 40px;
+    display: flex;
+}
+.card3 {
+    width: 600px;
+    height: 310px;
+    border-radius: 45px;
+    border: 1px solid black;
+    padding: 50px;
+    display: flex;
+    flex-direction: wrap ;
+    justify-content: space-between;
+    background-color:#191A23;
+}
+
+.card3 h1{
+    width: 221px;
+    height: 76px;
+    background: #f3f3f3;
+    margin: 0; 
+    border-radius: 14px;
+}
+.img {
+    width: 210px;
+    height: 166px;
+    margin-top: 10px;
+}
+
+.link img {
+    
+    margin-top: 150px;
+}
+.block{
+    display: block;
+}
+.card4{
+    width: 600px;
+    height: 310px;
+    border-radius: 45px;
+    border: 1px solid black;
+    padding: 50px;
+    display: flex;
+    flex-direction: wrap ;
+    justify-content: space-between;
+    background-color: #f3f3f3;
+}
+
+.card4 h1{
+    width: 221px;
+    height: 76px;
+    background: #B9FF66;
+    margin: 0; 
+    border-radius: 14px;
+}
+.img {
+    width: 210px;
+    height: 166px;
+    margin-top: 10px;
+}
+
+.link img {
+    
+    margin-top: 150px;
+}
+.block{
+    display: block;
+}
+.cardsf {
+    width: 1440px;
+    height: 310px;
+    padding-right: 100px;
+    padding-left: 100px;
+    gap: 40px;
+    display: flex;
+}
+.card5 {
+    width: 600px;
+    height: 310px;
+    border-radius: 45px;
+    border: 1px solid black;
+    padding: 50px;
+    display: flex;
+    flex-direction: wrap ;
+    justify-content: space-between;
+    background-color: #B9ff66;
+}
+
+.card5 h1{
+    width: 221px;
+    height: 76px;
+    background: #f3f3f3;
+    margin: 0; 
+    border-radius: 14px;
+}
+.img {
+    width: 210px;
+    height: 166px;
+    margin-top: 10px;
+}
+
+.link img {
+    
+    margin-top: 150px;
+}
+.block{
+    display: block;
+}
+.card6 {
+    width: 600px;
+    height: 310px;
+    border-radius: 45px;
+    border: 1px solid black;
+    padding: 50px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    background-color: black; 
+}
+.cards {
+    padding-bottom: 170px;
+}
+.cardse {
+    padding-bottom: 170px;
+}
+.cardsf {
+    padding-bottom: 170px;
+}
+.ctn{
+    width: 1440px;
+    height: 394px;
+}
+.ctn div{
+    border-radius: 45px;
+    padding-right: 60px;
+    padding-left: 60px;
+    display: fixed;
+    background-color: #f3f3f3;
+}
+
